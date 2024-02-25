@@ -1,6 +1,8 @@
 DeFossilize FLUID
 =================
 
+Work in progress is [here](https://github.com/MatthiasWM/fltk/tree/fluid_c98_to_c11).
+
 FLUID is the Fast Light User Interface Designer that is included with FLTK. FLUID can be used as a command line tool to quickly convert .fl files into C++ source code files, or interactive mode to create windows and dialog boxes with a hierarchy of user interface element.
 
 FLUID was started in the mid 1990's and grew over time. Its base code was close to C with a few classes to implement a factory. Over time, various developers added a colorful mix of features, and as FLTK itself grew, new widgets needed to be supported in FLUID as well. For reasons I don't want to get into here, there are no templates, RTTI, or std library elements in FLUID. This changes in 2024, and I have taken this as a sign to incrementally improve and modernize FLUID.
