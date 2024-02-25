@@ -7,7 +7,7 @@ FLUID was started in the mid 1990's and grew over time. Its base code was close 
 
 My own C++ knowledge is self taught in the early 90's, so this endeavor is as much a learning experience for me, trying to sort things out as I go.
 
-An initial request on [[Reddit https://www.reddit.com/r/cpp/comments/1aytf1n/refactoring_for_c_dinosaurs/]] lead to a ton of previous experience, helpful hints and tips, and great links to other resources.
+An initial request on [Reddit r/cpp](https://www.reddit.com/r/cpp/comments/1aytf1n/refactoring_for_c_dinosaurs/) lead to a ton of previous experience, helpful hints and tips, and great links to other resources.
 
 I will try to keep this diary current, maybe as a path for other modernization project, probably with some dead ends too, and also some how to *not* do things. 
 
