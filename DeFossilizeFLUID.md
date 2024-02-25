@@ -14,3 +14,5 @@ An initial request on [Reddit r/cpp](https://www.reddit.com/r/cpp/comments/1aytf
 I will try to keep this diary current, maybe as a path for other modernization project, probably with some dead ends too, and also some how to *not* do things. 
 
 Matthias
+
+- [[DeFossilizeTheImpatient]]
