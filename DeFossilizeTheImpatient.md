@@ -26,5 +26,7 @@ A few observations
 
 I will revert my `-Weverything` changes for now, but yeah, the decision to systematically go through the code was a good one. 
 
-Enough played for today. 
+Enough played for today.
+
+PS: it was too easy, so I just *had* to do it. I added the line `set(CMAKE_CXX_CLANG_TIDY "clang-tidy;-checks=*")` to the top level `CMakeLists.txt`, and I got a huge wall of suggestion on how to improve the code. It actually crashed clang-tidy before I even got to the FLUID code. - Yes, I know that I can set and clear individual analysis modules. This was just or fun, and fun it was!
 
