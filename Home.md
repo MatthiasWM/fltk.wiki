@@ -23,6 +23,7 @@ Major changes will include:
 - [ ] use `constexpr` and enum classes wherever it makes sense (do you know the difference between `FL_Caps_Lock` and `FL_CAPS_LOCK`? Wouldn't if be better if they were named `Key::Caps_Lock` and `Modifier::Caps_Lock`?)
 - [ ] use classes even if we just represent integers, so they are not intermixed (do you know what `myWidget->color(16711680)` does? Maybe `myWidget->color(0xff0000)` is better? But is that red or green? How about `myWidget->color(RGBColorI(0, 255, 0)`? Oh, it's green!)
 - [ ] again, type safety: `if (Fl::event_key()==FL_RED)` should generate an error at compile time!
+- [ ] be perfectly clear about ownership. Who owns the text in `const char* Fl_Widget::label()`? Hint: it's not `Fl_Widget`, at least not always.
 
 Trust the Compiler
 ------------------
