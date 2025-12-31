@@ -45,7 +45,7 @@ Why are we doing this?
 
 If the text above sounds complicated at first, the implementation really isn't once we got the pattern down. The FL shim can be written in a week or two. The bigger work (but also the fun part) is going through the fltk3 API and finally fix and modernize everything we ever wanted to fix about FLTK1 without sacrificing any back compatibility.
 
-Have a last look at [test/button](https://github.com/MatthiasWM/fltk/blob/fltk3/test/button.cxx). The code mixes fltk3 and FLTK1 buttons easily. We could derive a new class from `Fl_Button` or `fltk3::Button`, either with a new `draw()` method, and everything would still work as expected.
+Have a last look at [test/button](https://github.com/MatthiasWM/fltk/blob/fltk3/test/button.cxx). The code mixes fltk3 (`b2`, `b3`) and FLTK1 (`b1`) buttons easily. We could derive a new class from `Fl_Button` or `fltk3::Button`, either with a new `draw()` method, and everything would still work as expected.
 
 
 
