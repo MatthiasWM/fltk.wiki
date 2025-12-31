@@ -20,7 +20,7 @@ Gradual Transition
 The initial fltk3 API and implementation will simply replace all `Fl` references (`Fl_`, `fl_`, `Fl::`) with a new `fltk3::` namespace and completely clean up the global namespace.
 
 Major changes will include:
-- [ ] get rid of any `const char*` and `char*` types where we meant to say `std::string`
+- [ ] get rid of any `const char*` and `char*` types where we meant to say `std::string`, avoid doubling APIs and providing both `const char*` *and* `std::string` everywhere for back compatibility
 - [ ] get rid of all `#define` statements, cludges, and trickery
 - [ ] use `constexpr` and enum classes wherever it makes sense (do you know the difference between `FL_Caps_Lock` and `FL_CAPS_LOCK`? Wouldn't if be better if they were named `Key::Caps_Lock` and `Modifier::Caps_Lock`?)
 - [ ] use classes even if we just represent integers, so they are not intermixed (do you know what `myWidget->color(16711680)` does? Maybe `myWidget->color(0xff0000)` is better? But is that red or green? How about `myWidget->color(RGBColorI(0, 255, 0)`? Oh, it's green!)
