@@ -3,7 +3,7 @@ fltk3
 
 This is a collection of thought on trying to implement fltk3 - again.
 
-- Feasibility Test
+- [Feasibility Test](FeasibilityTest)
 
 Safe FLTK
 ---------
