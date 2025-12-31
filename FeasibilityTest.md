@@ -32,7 +32,7 @@ In `[fltk3/Widget.H](https://github.com/MatthiasWM/fltk/blob/fltk3/fltk3/Widget.
 
 [fltk3/Button.H](https://github.com/MatthiasWM/fltk/blob/fltk3/fltk3/Widget.H) gets a very similar treatment. I provided `IButtonShim` for testing an additional override ale virtual method, but it's not technically needed here.
 
-Overridable virtual functions need one extra hop in the fltk3 implementation to allow shims to override them. So `fltk3::Button::draw()` is now divided into [dispatch](https://github.com/MatthiasWM/fltk/blob/b7fad3ce162d32bb6fd2b218620cd17c09796afb/src/Button.cxx#L68) and [implementation](https://github.com/MatthiasWM/fltk/blob/b7fad3ce162d32bb6fd2b218620cd17c09796afb/src/Button.cxx#L74).
+Overridable virtual functions need one extra hop in the fltk3 implementation to allow shims to override them. So `fltk3::Button::draw()` is now divided into [dispatch](https://github.com/MatthiasWM/fltk/blob/7b98054641405c98c6f9b091fcac156b0be8b555/src/Button.cxx#L68) and [implementation](https://github.com/MatthiasWM/fltk/blob/b7fad3ce162d32bb6fd2b218620cd17c09796afb/src/Button.cxx#L74).
 
 The FLTK1 shims use [multiple inheritance](https://github.com/MatthiasWM/fltk/blob/b7fad3ce162d32bb6fd2b218620cd17c09796afb/FL/Fl_Button.H#L38) (it's perfectly fine to do with abstract classes) to translate from 1 to 3.  The F1 constructor also creates the f3 widget and links them through `shim_` and `impl_`. The destructor also destroy the implementation and vice versa (or not, if this were an interface to another language).
 
